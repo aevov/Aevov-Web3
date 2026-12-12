@@ -486,6 +486,16 @@ Join the decentralized AI revolution:
 
 ---
 
+## Position Layer
+
+Web 3 in the estate's own terms is the neurosymbolic rung, and the bands that placement is graded against are
+published in [quantum-web-standards/WAVE-LADDER.md](https://github.com/aevov/quantum-web-standards/blob/main/WAVE-LADDER.md). The position they rest on is published as seven papers in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record names Ifá cosmology as the root, and
+the same papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) states the conditions under which a rung placement is a checkable claim.
+This repository states a platform built against that rung and adds no premise to the position.
+
 ## License
 
 GNU Affero General Public License v3.0 - see [LICENSE](LICENSE)
