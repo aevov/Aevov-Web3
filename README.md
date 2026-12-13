@@ -496,6 +496,26 @@ the same papers are rendered as pages on
 [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) states the conditions under which a rung placement is a checkable claim.
 This repository states a platform built against that rung and adds no premise to the position.
 
+## Settlement Record
+
+The AevCoin lines above — "Earn AevCoin for contributing compute, storage, and patterns (pending integration)",
+and the per-request figures in the engine table — predate the record that now defines the credential.
+[aevov/aevcoin](https://github.com/aevov/aevcoin) is the designated AevCoin record, dated 2026-12-12: ticker AEV,
+Proof-of-Coherence, a 21,000,000 cap at 6 decimals, with the mint rule normalised against a fixed epoch pool
+because the earlier formulation "mints per event with no ceiling"
+([`paper/aevcoin-waterchain.md:119-121`](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L119-L121)).
+
+Two readings follow for this repository. A row that prices a request in AEV is a product figure and not a mint
+rule: emission is stated in that record's `EMISSION.md`, and no per-request number is a term of it. And the Web3
+plane this repository occupies is the settlement plane that credential is defined against rather than converted
+into — that record states there is no peg to Bitcoin, nothing wrapped from it and nothing redeemable in it
+([`paper/aevcoin-waterchain.md:301-303`](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L301-L303)).
+
+The implementation claim is on the record, not on this page. [AEVOV-WEB4-ARCHITECTURE-PAPER.md:91](https://github.com/aevov/Aevov-Web3/blob/35e3a416536a6c267e13c03fb5c1a23987795e41/AEVOV-WEB4-ARCHITECTURE-PAPER.md#L91)
+states "Token accounting exists but no waterchain, no wallets, no consensus", and the WaterChain row of that
+record's [Status](https://github.com/aevov/aevcoin#status) table reads that line as its evidence, so the status of
+ledger integration is decided by a graded read of this tree rather than asserted here.
+
 ## License
 
 GNU Affero General Public License v3.0 - see [LICENSE](LICENSE)
