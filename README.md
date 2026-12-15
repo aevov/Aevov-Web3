@@ -14,7 +14,7 @@
 [![Plugins](https://img.shields.io/badge/plugins-41-purple?style=for-the-badge)](#plugin-ecosystem)
 [![Tests](https://img.shields.io/badge/tests-2816%20passing-brightgreen?style=for-the-badge)](#testing)
 
-[Whitepaper](white-paper.md) | [Web4 Architecture](AEVOV-WEB4-ARCHITECTURE-PAPER.md) | [Quick Start](#quick-start) | [Documentation](#documentation)
+[Whitepaper](documentation/white-paper.md) | [Web4 Architecture](AEVOV-WEB4-ARCHITECTURE-PAPER.md) | [Quick Start](#quick-start) | [Documentation](#documentation)
 
 </div>
 
@@ -477,7 +477,7 @@ Join the decentralized AI revolution:
 
 | Document | Description |
 |----------|-------------|
-| [Whitepaper](white-paper.md) | Project vision and tokenomics |
+| [Whitepaper](documentation/white-paper.md) | Project vision and tokenomics |
 | [Web4 Architecture](AEVOV-WEB4-ARCHITECTURE-PAPER.md) | Technical roadmap |
 | [Developer Docs](DEVELOPER_DOCS.md) | API and integration guides |
 | [User Guide](USER_GUIDE.md) | End-user documentation |
@@ -596,7 +596,7 @@ GNU Affero General Public License v3.0 - see [LICENSE](LICENSE)
 
 **Aevov - The Decentralized AI Operating System**
 
-[Get Started](QUICK-START-GUIDE.md) | [Read the Whitepaper](white-paper.md) | [Join Discord](https://discord.gg/aevov)
+[Get Started](QUICK-START-GUIDE.md) | [Read the Whitepaper](documentation/white-paper.md) | [Join Discord](https://discord.gg/aevov)
 
 ---
 
